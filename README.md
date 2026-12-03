@@ -1,3 +1,8 @@
+> **📦 本仓库已归档迁移（2026-12-03）**  
+> 最新账号安全边界、免密码 + 订单页一次性临时 `Session JSON`（系统不入库、开通后可退出所有设备撤销）说明与国内开票指南已统一合并至：**[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)**，官网信任公示见 [payforgpt.com/trust](https://payforgpt.com/trust)。
+
+---
+
 # ChatGPT Plus / Pro（5x · 20x）充值安全与选购手册（中文）
 
 面向在中国大陆、没有稳定外卡或官方扣款经常失败的用户：如何**安全**地核对官方套餐、选择 Plus / Pro 5x / 20x，以及在第三方站下单时如何自保。
